@@ -228,6 +228,25 @@
       "one_line_summary": "本週 AI 產業聚焦於安全對齊的大型語言模型、雲端安全程式碼代理、推理快取技術、開放式互動模擬模型與即時詐騙偵測，顯示技術突破與商業落地同步加速。",
       "report": "reports/2026/2026-11-09.md",
       "email_sent": false
+    },
+    {
+      "period_end": "2026-11-23",
+      "event_keys": [
+        "amazon-textract-insights",
+        "databricks-genie-zeroops",
+        "moe-inference-180b",
+        "bedrock-agentcore-payments",
+        "openai-chip-design-gpt6",
+        "aws-kv-caching-agent"
+      ],
+      "trend_names": [
+        "生成式 AI 與結構化資料的融合",
+        "自治資料與模型運維工具的成熟",
+        "大規模 MoE 推理與硬體設計的 AI 助力"
+      ],
+      "one_line_summary": "本週 AI 產業聚焦於可驗證文件生成式 AI、自治資料管線代理、MoE 推理記憶體突破、AI 代理支付與自建 LLM 成本優化，顯示技術驗證與商業化加速並行。",
+      "report": "reports/2026/2026-11-23.md",
+      "email_sent": false
     }
   ]
 }
