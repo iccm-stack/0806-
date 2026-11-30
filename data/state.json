@@ -247,6 +247,24 @@
       "one_line_summary": "本週 AI 產業聚焦於可驗證文件生成式 AI、自治資料管線代理、MoE 推理記憶體突破、AI 代理支付與自建 LLM 成本優化，顯示技術驗證與商業化加速並行。",
       "report": "reports/2026/2026-11-23.md",
       "email_sent": false
+    },
+    {
+      "period_end": "2026-11-30",
+      "event_keys": [
+        "gpt6-protein-design",
+        "shirudo-runtime",
+        "ifood-coding-agents",
+        "mass-spec-skills",
+        "alloydb-omni-local-models"
+      ],
+      "trend_names": [
+        "生成式 AI 進入生物醫藥設計",
+        "AI 驅動的即時系統防護",
+        "AI 輔助質譜解析加速分子結構鑑定"
+      ],
+      "one_line_summary": "本週 AI 產業出現兩項重大技術突破：GPT‑6 具備內在蛋白質設計能力，與 OpenAI 與 Cisco 合作的開源 Linux 安全運行時 Shirudo，同時呈現 AI 在生物醫藥與系統安全的跨域影響。",
+      "report": "reports/2026/2026-11-30.md",
+      "email_sent": false
     }
   ]
 }
