@@ -265,6 +265,25 @@
       "one_line_summary": "本週 AI 產業出現兩項重大技術突破：GPT‑6 具備內在蛋白質設計能力，與 OpenAI 與 Cisco 合作的開源 Linux 安全運行時 Shirudo，同時呈現 AI 在生物醫藥與系統安全的跨域影響。",
       "report": "reports/2026/2026-11-30.md",
       "email_sent": false
+    },
+    {
+      "period_end": "2026-12-07",
+      "event_keys": [
+        "quantum-error-correction",
+        "momentic-gpt6-testing-agents",
+        "google-adk-nl2sql-metrics",
+        "molmo3-3d-vision-language",
+        "fine-grained-manipulation",
+        "geonemo-toolkit"
+      ],
+      "trend_names": [
+        "量子錯誤更正效能提升",
+        "多模態 3D 理解擴散",
+        "自適應測試自動化興起"
+      ],
+      "one_line_summary": "本週 AI 與量子領域呈現多元突破：NVIDIA 以 Groq 3 LPX 在量子錯誤更正上取得首屆突破，Molmo 3 引入 3D 視覺語言模型，Momentic 推出自適應測試代理，Google Cloud 發布 NL2SQL 評估指標指南，BAIR 探索細緻機械手臂剝皮，NVIDIA 釋出 GeoNeMo 地理空間 AI 工具箱。",
+      "report": "reports/2026/2026-12-07.md",
+      "email_sent": false
     }
   ]
 }
